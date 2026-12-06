@@ -17,6 +17,28 @@ class Quiz:
 		return user_answer == self.answer
 
 
+def default_quizzes():
+	"""Return the default quizzes about IT and Python basics."""
+	return [
+		Quiz("Who created the Python programming language?",
+			 ["Guido van Rossum", "Linus Torvalds", "Bjarne Stroustrup", "James Gosling"], 1),
+		Quiz("Which Python data type stores True or False?",
+			 ["int", "str", "bool", "list"], 3),
+		Quiz("Which Git command saves a snapshot of your changes?",
+			 ["git push", "git commit", "git clone", "git pull"], 2),
+		Quiz("What does CPU stand for?",
+			 ["Central Processing Unit", "Computer Personal Unit",
+			  "Central Program Utility", "Control Processing User"], 1),
+		Quiz("Which symbol starts a comment in Python?",
+			 ["//", "<!--", "#", "/*"], 3),
+		Quiz("Which keyword is used to define a function in Python?",
+			 ["func", "function", "define", "def"], 4),
+	    Quiz("What does HTML stand for?",
+             ["HyperText Markup Language", "High Tech Modern Language",
+              "Home Tool Markup Language", "Hyperlink Text Making Language"], 1),
+	]
+
+
 def show_menu():
 	print()
 	print("=" * 40)
@@ -53,20 +75,17 @@ def ask_number(prompt, min_value, max_value):
 
 
 def main():
+	quizzes = default_quizzes()
+
 	try:
 		while True:
 			show_menu()
 			choice = ask_number("Choose: ", 1, 5)
 
 			if choice == 1:
-				# Temporary test for the Quiz class (we will replace this in Step 6)
-				sample = Quiz("Who created Python?", ["Guido", "Linus", "Bjarne", "James"], 1)
-				sample.show()
-				user_answer = ask_number("Your answer: ", 1, 4)
-				if sample.is_correct(user_answer):
-					print("Correct!")
-				else:
-					print("Wrong!")
+				# Temporary test (we will replace this in Step 6)
+				print(f"There are {len(quizzes)} quizzes.")
+				quizzes[0].show()
 			elif choice == 2:
 				print("Add Quiz (coming soon)")
 			elif choice == 3:
@@ -83,5 +102,3 @@ def main():
 
 if __name__ == "__main__":
 	main()
-	
-
