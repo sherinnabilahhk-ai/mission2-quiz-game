@@ -1,0 +1,85 @@
+{
+  "quizzes": [
+    {
+      "question": "Who created the Python programming language?",
+      "choices": [
+        "Guido van Rossum",
+        "Linus Torvalds",
+        "Bjarne Stroustrup",
+        "James Gosling"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which Python data type stores True or False?",
+      "choices": [
+        "int",
+        "str",
+        "bool",
+        "list"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which Git command saves a snapshot of your changes?",
+      "choices": [
+        "git push",
+        "git commit",
+        "git clone",
+        "git pull"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What does CPU stand for?",
+      "choices": [
+        "Central Processing Unit",
+        "Computer Personal Unit",
+        "Central Program Utility",
+        "Control Processing User"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which symbol starts a comment in Python?",
+      "choices": [
+        "//",
+        "<!--",
+        "#",
+        "/*"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which keyword is used to define a function in Python?",
+      "choices": [
+        "func",
+        "function",
+        "define",
+        "def"
+      ],
+      "answer": 4
+    },
+    {
+      "question": "What does HTML stand for?",
+      "choices": [
+        "HyperText Markup Language",
+        "High Tech Modern Language",
+        "Home Tool Markup Language",
+        "Hyperlink Text Making Language"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Question: What does RAM stand for?",
+      "choices": [
+        "Choice 1: Random Access Memory",
+        "Choice 2: Read Only Memory",
+        "Choice 3: Rapid Action Mode",
+        "Choice 4: Remote Access Machine"
+      ],
+      "answer": 1
+    }
+  ],
+  "best_score": 2
+}
