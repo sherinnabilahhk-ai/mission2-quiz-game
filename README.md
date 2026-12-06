@@ -1,4 +1,3 @@
-markdown
 # Mission 2 Quiz Game
 
 ## Project Overview
