@@ -73,6 +73,30 @@ def ask_number(prompt, min_value, max_value):
 
 		return number
 
+def play_quiz(quizzes):
+    """Ask every quiz one by one and return the number of correct answers."""
+    if len(quizzes) == 0:
+        print("There are no quizzes yet. Add a quiz first.")
+        return 0
+
+    correct = 0
+    for number, quiz in enumerate(quizzes, start=1):
+        print()
+        print(f"[Question {number} of {len(quizzes)}]")
+        quiz.show()
+        user_answer = ask_number("Your answer: ", 1, 4)
+
+        if quiz.is_correct(user_answer):
+            print("Correct!")
+            correct += 1
+        else:
+            right_choice = quiz.choices[quiz.answer - 1]
+            print(f"Wrong. The answer is {quiz.answer}) {right_choice}")
+
+    print()
+    print(f"Result: {correct} / {len(quizzes)} correct")
+    return correct
+
 
 def main():
 	quizzes = default_quizzes()
@@ -83,9 +107,7 @@ def main():
 			choice = ask_number("Choose: ", 1, 5)
 
 			if choice == 1:
-				# Temporary test (we will replace this in Step 6)
-				print(f"There are {len(quizzes)} quizzes.")
-				quizzes[0].show()
+				play_quiz(quizzes)
 			elif choice == 2:
 				print("Add Quiz (coming soon)")
 			elif choice == 3:
