@@ -65,3 +65,4 @@ mission2-quiz-game/
 - `quizzes`: list of quizzes. `answer` is the number of the correct choice (1–4).
 - `best_score`: the highest number of correct answers.
 ```
+Updated from the cloned repository.
